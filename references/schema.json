@@ -1,0 +1,184 @@
+{
+  "tier1": {
+    "subject": {
+      "type": "string",
+      "description": "Main subject — who/what appears in the image",
+      "required": true
+    },
+    "action": {
+      "type": "string",
+      "description": "What the subject is doing",
+      "default": null
+    },
+    "environment": {
+      "type": "string",
+      "description": "Setting/location of the scene",
+      "default": null
+    },
+    "style": {
+      "type": "string",
+      "description": "Visual aesthetic — photorealistic, cinematic, anime, oil painting, etc.",
+      "default": "photorealistic"
+    }
+  },
+  "tier2": {
+    "mood": {
+      "type": "string",
+      "description": "Emotional tone — serene, dramatic, playful, mysterious, epic, warm, etc.",
+      "default": null
+    },
+    "lighting": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": ["natural", "studio", "dramatic", "neon", "golden hour", "moonlit", "overcast", "rembrandt", "split", "rim"],
+          "default": null
+        },
+        "direction": {
+          "type": "string",
+          "enum": ["front", "left", "right", "overhead", "backlit", "diffuse"],
+          "default": null
+        },
+        "color_temperature": {
+          "type": "string",
+          "description": "Warm, cool, neutral, or hex value (e.g., #FFD700)",
+          "default": null
+        }
+      }
+    },
+    "camera": {
+      "type": "object",
+      "properties": {
+        "angle": {
+          "type": "string",
+          "enum": ["eye-level", "low-angle", "high-angle", "bird's-eye", "worm's-eye", "dutch", "overhead"],
+          "default": null
+        },
+        "lens": {
+          "type": "string",
+          "description": "Focal length — 24mm, 35mm, 50mm, 85mm, 135mm, macro",
+          "default": null
+        },
+        "aperture": {
+          "type": "string",
+          "description": "f-stop — f/1.4, f/2.8, f/5.6, f/11",
+          "default": null
+        },
+        "depth_of_field": {
+          "type": "string",
+          "enum": ["shallow", "moderate", "deep"],
+          "default": null
+        }
+      }
+    },
+    "color_palette": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Dominant colors — names or hex codes (e.g., ['#FF6B6B', 'deep navy', '#4ECDC4'])",
+      "default": null
+    },
+    "composition": {
+      "type": "object",
+      "properties": {
+        "rule": {
+          "type": "string",
+          "enum": ["rule-of-thirds", "centered", "symmetrical", "golden-ratio", "leading-lines", "frame-within-frame"],
+          "default": null
+        },
+        "framing": {
+          "type": "string",
+          "enum": ["extreme-close-up", "close-up", "medium-shot", "full-body", "wide-shot", "establishing-shot"],
+          "default": null
+        },
+        "negative_space": {
+          "type": "string",
+          "description": "Where to leave empty space — top, left, text-safe zone, etc.",
+          "default": null
+        }
+      }
+    }
+  },
+  "tier3": {
+    "details": {
+      "type": "object",
+      "properties": {
+        "clothing": {
+          "type": "string",
+          "description": "Clothing description",
+          "default": null
+        },
+        "weather": {
+          "type": "string",
+          "description": "Atmospheric conditions",
+          "default": null
+        },
+        "materials": {
+          "type": "string",
+          "description": "Material descriptions — metal, wood, glass, fabric, etc.",
+          "default": null
+        },
+        "accessories": {
+          "type": "string",
+          "description": "Props and accessories",
+          "default": null
+        },
+        "time_of_day": {
+          "type": "string",
+          "description": "Specific time — dawn, midday, golden hour, twilight, midnight",
+          "default": null
+        },
+        "era": {
+          "type": "string",
+          "description": "Historical or futuristic period — 1920s art deco, cyberpunk 2077, medieval, etc.",
+          "default": null
+        }
+      }
+    },
+    "textures": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Surface qualities — matte, glossy, rough, fabric grain, brushstrokes, etc.",
+      "default": null
+    },
+    "effects": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Post-processing — film grain, lens flare, bokeh, motion blur, vignette, chromatic aberration",
+      "default": null
+    },
+    "negative_prompt": {
+      "type": "string",
+      "description": "What to explicitly EXCLUDE — watermarks, text, extra limbs, blurry, etc.",
+      "default": null
+    },
+    "style_references": {
+      "type": "string",
+      "description": "Artistic references — 'in the style of Wes Anderson', 'Ghibli-inspired', 'Greg Rutkowski', etc.",
+      "default": null
+    }
+  },
+  "api": {
+    "resolution": {
+      "type": "string",
+      "enum": ["1K", "2K", "4K"],
+      "default": "1K"
+    },
+    "aspectRatio": {
+      "type": "string",
+      "enum": ["1:1", "16:9", "9:16", "3:4", "4:3", "21:9"],
+      "default": "1:1"
+    },
+    "thinking": {
+      "type": "string",
+      "enum": ["minimal", "high"],
+      "default": "high"
+    },
+    "numberOfImages": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 4,
+      "default": 1
+    }
+  }
+}
