@@ -1,0 +1,32 @@
+# Context Inference Rules
+# The skill scans assembled JSON field VALUES (not preset names) to infer API parameters.
+# Rules are evaluated top-to-bottom; first match wins. Default applies if no rule matches.
+
+aspect_ratio_rules:
+  - keywords: ["landscape", "panorama", "establishing-shot", "wide-shot", "hero-section", "splash-screen", "banner", "dashboard"]
+    value: "16:9"
+  - keywords: ["portrait", "full-body", "app-store", "phone", "onboarding", "mobile", "story", "9:16"]
+    value: "9:16"
+  - keywords: ["card-art", "walkthrough", "3:4", "tarot"]
+    value: "3:4"
+  - keywords: ["environment-concept", "ultrawide", "cinematic-wide", "21:9"]
+    value: "21:9"
+  - keywords: ["4:3", "classic"]
+    value: "4:3"
+  - default: "1:1"
+
+thinking_rules:
+  - keywords: ["multiple characters", "complex scene", "detailed environment", "multi-reference", "intricate", "many elements"]
+    value: "high"
+  - keywords: ["simple", "icon", "sprite", "single object", "flat style", "minimal", "logo", "thumbnail"]
+    value: "minimal"
+  - default: "high"
+
+resolution_rules:
+  - keywords: ["icon", "thumbnail", "sprite", "notification", "small", "avatar"]
+    value: "1K"
+  - keywords: ["product-mockup", "editorial", "portrait", "card-art", "app-store", "character-concept", "medium"]
+    value: "2K"
+  - keywords: ["4K", "print", "poster", "splash", "hero-section", "wallpaper", "large", "high-res"]
+    value: "4K"
+  - default: "1K"
