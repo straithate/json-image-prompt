@@ -1,0 +1,11 @@
+{
+  "_meta": { "name": "App Icon", "category": "app", "description": "Bold simple app icons with rounded square composition" },
+  "style": "modern app icon design, bold shape, clean and simple",
+  "mood": "bold and recognizable",
+  "lighting": { "type": "studio", "direction": "front" },
+  "composition": { "rule": "centered", "framing": "close-up" },
+  "color_palette": ["single bold gradient", "white accent"],
+  "textures": ["smooth glossy finish"],
+  "negative_prompt": "Do NOT include text longer than 1 letter, busy details, photorealism, or thin lines",
+  "api": { "resolution": "4K", "aspectRatio": "1:1", "thinking": "minimal" }
+}

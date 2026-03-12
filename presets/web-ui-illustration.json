@@ -1,0 +1,11 @@
+{
+  "_meta": { "name": "Web UI Illustration", "category": "web", "description": "Flat or semi-flat illustrations for empty states, onboarding, and features" },
+  "style": "modern flat illustration, clean vector style, semi-flat with subtle gradients",
+  "mood": "friendly and approachable",
+  "lighting": { "type": "natural", "direction": "diffuse" },
+  "composition": { "rule": "centered", "framing": "medium-shot" },
+  "color_palette": ["soft pastels", "muted primary colors", "white space"],
+  "textures": ["flat matte surfaces", "subtle noise grain"],
+  "negative_prompt": "Do NOT include photorealistic textures, dark themes, complex shadows, or 3D rendering",
+  "api": { "resolution": "1K", "aspectRatio": "1:1", "thinking": "minimal" }
+}

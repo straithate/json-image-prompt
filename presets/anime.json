@@ -1,0 +1,12 @@
+{
+  "_meta": { "name": "Anime", "category": "general", "description": "Japanese anime art style with vibrant colors and expressive characters" },
+  "style": "anime art style, cel-shaded, vibrant, Japanese animation",
+  "mood": "vibrant",
+  "lighting": { "type": "studio", "direction": "front", "color_temperature": "cool" },
+  "camera": { "depth_of_field": "moderate" },
+  "composition": { "framing": "medium-shot" },
+  "color_palette": ["vivid blues", "warm pinks", "bright highlights"],
+  "effects": ["clean linework", "soft cel-shading"],
+  "negative_prompt": "Do NOT include photorealistic textures, Western cartoon style, or 3D rendering",
+  "api": { "resolution": "2K", "aspectRatio": "1:1", "thinking": "high" }
+}

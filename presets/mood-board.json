@@ -1,0 +1,12 @@
+{
+  "_meta": { "name": "Mood Board", "category": "cross-over", "description": "Collage-style mood boards with multiple reference elements" },
+  "style": "mood board collage, mixed media, curated aesthetic references",
+  "mood": "inspirational and curated",
+  "lighting": { "type": "natural", "direction": "diffuse" },
+  "composition": { "framing": "wide-shot" },
+  "color_palette": ["cohesive palette across all elements"],
+  "textures": ["mixed textures", "fabric swatches", "paper cutouts"],
+  "effects": ["subtle drop shadows between elements", "slight overlap"],
+  "negative_prompt": "Do NOT include text labels, watermarks, messy arrangements, or clashing colors",
+  "api": { "resolution": "2K", "aspectRatio": "16:9", "thinking": "high" }
+}

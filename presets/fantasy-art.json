@@ -1,0 +1,12 @@
+{
+  "_meta": { "name": "Fantasy Art", "category": "general", "description": "Epic fantasy illustration with rich detail and dramatic atmosphere" },
+  "style": "epic fantasy illustration, detailed digital painting, concept art",
+  "mood": "epic and mystical",
+  "lighting": { "type": "dramatic", "direction": "backlit", "color_temperature": "#FFD700" },
+  "camera": { "depth_of_field": "deep" },
+  "composition": { "rule": "golden-ratio", "framing": "wide-shot" },
+  "color_palette": ["deep purples", "gold", "#1A1A2E", "emerald green"],
+  "effects": ["magical particles", "volumetric light rays"],
+  "negative_prompt": "Do NOT include modern objects, text, watermarks, or cartoon style",
+  "api": { "resolution": "2K", "aspectRatio": "16:9", "thinking": "high" }
+}

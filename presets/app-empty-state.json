@@ -1,0 +1,10 @@
+{
+  "_meta": { "name": "App Empty State", "category": "app", "description": "Whimsical lightweight illustrations for empty content states" },
+  "style": "whimsical line illustration, lightweight, cheerful",
+  "mood": "lighthearted and encouraging",
+  "lighting": { "type": "natural", "direction": "diffuse" },
+  "composition": { "rule": "centered", "framing": "medium-shot", "negative_space": "generous whitespace around subject" },
+  "color_palette": ["muted accent color", "light gray lines", "white background"],
+  "negative_prompt": "Do NOT include heavy detail, dark colors, photorealism, or crowded compositions",
+  "api": { "resolution": "1K", "aspectRatio": "1:1", "thinking": "minimal" }
+}

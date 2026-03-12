@@ -1,0 +1,11 @@
+{
+  "_meta": { "name": "Oil Painting", "category": "general", "description": "Classical oil painting style with rich textures and brushwork" },
+  "style": "oil painting, classical fine art, rich impasto brushwork",
+  "mood": "contemplative",
+  "lighting": { "type": "rembrandt", "direction": "left", "color_temperature": "warm" },
+  "camera": { "depth_of_field": "moderate" },
+  "textures": ["thick brushstrokes", "canvas texture", "impasto highlights"],
+  "effects": ["painterly quality", "rich color depth"],
+  "negative_prompt": "Do NOT include photorealistic rendering, digital look, flat colors, or sharp edges",
+  "api": { "resolution": "2K", "aspectRatio": "1:1", "thinking": "high" }
+}

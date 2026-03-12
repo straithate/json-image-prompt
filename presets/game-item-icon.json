@@ -1,0 +1,11 @@
+{
+  "_meta": { "name": "Game Item Icon", "category": "game", "description": "Centered item icons for game UI inventory systems" },
+  "style": "stylized game item icon, hand-painted, clean edges",
+  "mood": "vibrant",
+  "lighting": { "type": "studio", "direction": "front", "color_temperature": "neutral" },
+  "camera": { "angle": "high-angle", "depth_of_field": "deep" },
+  "composition": { "rule": "centered", "framing": "close-up" },
+  "textures": ["painted metal", "polished surfaces"],
+  "negative_prompt": "Do NOT include backgrounds, text, borders, hands, characters, or busy details",
+  "api": { "resolution": "1K", "aspectRatio": "1:1", "thinking": "minimal" }
+}

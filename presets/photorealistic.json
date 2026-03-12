@@ -1,0 +1,10 @@
+{
+  "_meta": { "name": "Photorealistic", "category": "general", "description": "Ultra-realistic photography with natural lighting and precise detail" },
+  "style": "photorealistic, ultra-detailed photograph, Canon EOS R5",
+  "lighting": { "type": "natural", "direction": "diffuse", "color_temperature": "neutral" },
+  "camera": { "lens": "50mm", "aperture": "f/2.8", "depth_of_field": "moderate", "angle": "eye-level" },
+  "composition": { "rule": "rule-of-thirds" },
+  "textures": ["real-world natural textures"],
+  "negative_prompt": "Do NOT include watermarks, text, artificial look, CGI feel, or digital artifacts",
+  "api": { "resolution": "2K", "aspectRatio": "1:1", "thinking": "high" }
+}

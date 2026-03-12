@@ -1,0 +1,11 @@
+{
+  "_meta": { "name": "Editorial Fashion", "category": "general", "description": "High-fashion editorial photography for magazines" },
+  "style": "high-fashion editorial photograph, Vogue cover quality, Canon EOS 90D",
+  "mood": "bold and confident",
+  "lighting": { "type": "studio", "direction": "left", "color_temperature": "cool" },
+  "camera": { "lens": "85mm", "aperture": "f/1.8", "depth_of_field": "shallow", "angle": "low-angle" },
+  "composition": { "rule": "rule-of-thirds", "framing": "full-body" },
+  "effects": ["fashion color grading", "slight skin smoothing"],
+  "negative_prompt": "Do NOT include watermarks, text, amateur lighting, or casual clothing style",
+  "api": { "resolution": "2K", "aspectRatio": "3:4", "thinking": "high" }
+}

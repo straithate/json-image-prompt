@@ -1,0 +1,12 @@
+{
+  "_meta": { "name": "Game Pixel Sprite", "category": "game", "description": "Pixel art sprites with clean grid alignment" },
+  "style": "pixel art, retro 16-bit style, clean pixel grid",
+  "mood": "nostalgic and charming",
+  "lighting": { "type": "natural", "direction": "front" },
+  "camera": { "angle": "eye-level", "depth_of_field": "deep" },
+  "composition": { "rule": "centered", "framing": "full-body" },
+  "color_palette": ["limited palette", "8-16 colors maximum"],
+  "textures": ["crisp pixel edges"],
+  "negative_prompt": "Do NOT include anti-aliasing, smooth gradients, photorealism, 3D rendering, or blurred edges",
+  "api": { "resolution": "1K", "aspectRatio": "1:1", "thinking": "minimal" }
+}

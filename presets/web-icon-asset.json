@@ -1,0 +1,11 @@
+{
+  "_meta": { "name": "Web Icon Asset", "category": "web", "description": "Minimal clean icons for web interfaces, centered subject" },
+  "style": "minimal flat icon design, clean edges, geometric",
+  "mood": "clean and professional",
+  "lighting": { "type": "studio", "direction": "front" },
+  "composition": { "rule": "centered", "framing": "close-up" },
+  "color_palette": ["single accent color", "white background"],
+  "textures": ["flat matte"],
+  "negative_prompt": "Do NOT include gradients, shadows, photorealism, text, or busy backgrounds",
+  "api": { "resolution": "1K", "aspectRatio": "1:1", "thinking": "minimal" }
+}

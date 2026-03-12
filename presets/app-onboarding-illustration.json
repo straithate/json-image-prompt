@@ -1,0 +1,11 @@
+{
+  "_meta": { "name": "App Onboarding Illustration", "category": "app", "description": "Friendly minimal illustrations for app onboarding screens" },
+  "style": "modern flat illustration, friendly, app onboarding style",
+  "mood": "welcoming and friendly",
+  "lighting": { "type": "natural", "direction": "diffuse" },
+  "composition": { "rule": "centered", "framing": "medium-shot" },
+  "color_palette": ["soft pastels", "brand-friendly accent color", "white background"],
+  "textures": ["flat matte", "subtle noise texture"],
+  "negative_prompt": "Do NOT include photorealism, dark themes, complex shadows, text, or UI elements",
+  "api": { "resolution": "1K", "aspectRatio": "9:16", "thinking": "minimal" }
+}

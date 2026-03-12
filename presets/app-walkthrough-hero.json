@@ -1,0 +1,10 @@
+{
+  "_meta": { "name": "App Walkthrough Hero", "category": "app", "description": "Step-by-step illustrations for app feature walkthroughs" },
+  "style": "clean illustration, consistent style, step-by-step tutorial art",
+  "mood": "helpful and guiding",
+  "lighting": { "type": "natural", "direction": "diffuse" },
+  "composition": { "rule": "centered", "framing": "medium-shot" },
+  "color_palette": ["brand accent color", "soft neutral background", "highlight color for focus"],
+  "negative_prompt": "Do NOT include photorealism, dark themes, unrelated objects, or complex backgrounds",
+  "api": { "resolution": "1K", "aspectRatio": "3:4", "thinking": "minimal" }
+}

@@ -1,0 +1,11 @@
+{
+  "_meta": { "name": "Game Environment Concept", "category": "game", "description": "Wide establishing shots for game world environments" },
+  "style": "environment concept art, painterly digital art, matte painting",
+  "mood": "atmospheric and immersive",
+  "lighting": { "type": "dramatic", "direction": "backlit", "color_temperature": "#FFB347" },
+  "camera": { "lens": "24mm", "depth_of_field": "deep", "angle": "eye-level" },
+  "composition": { "rule": "rule-of-thirds", "framing": "establishing-shot" },
+  "effects": ["atmospheric haze", "volumetric light"],
+  "negative_prompt": "Do NOT include characters, text, watermarks, UI elements, or modern objects",
+  "api": { "resolution": "2K", "aspectRatio": "21:9", "thinking": "high" }
+}

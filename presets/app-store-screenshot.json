@@ -1,0 +1,11 @@
+{
+  "_meta": { "name": "App Store Screenshot", "category": "app", "description": "Marketing-ready device mockups for App Store listings" },
+  "style": "app store marketing screenshot, device mockup, gradient background",
+  "mood": "polished and premium",
+  "lighting": { "type": "studio", "direction": "diffuse", "color_temperature": "cool" },
+  "camera": { "angle": "eye-level", "depth_of_field": "moderate" },
+  "composition": { "rule": "centered", "framing": "medium-shot" },
+  "effects": ["subtle device shadow", "glossy screen reflection"],
+  "negative_prompt": "Do NOT include hands, people, text overlays, watermarks, or cluttered backgrounds",
+  "api": { "resolution": "2K", "aspectRatio": "9:16", "thinking": "minimal" }
+}

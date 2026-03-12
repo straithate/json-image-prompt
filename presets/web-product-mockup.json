@@ -1,0 +1,11 @@
+{
+  "_meta": { "name": "Web Product Mockup", "category": "web", "description": "Clean device mockups with gradient backgrounds for landing pages" },
+  "style": "clean product mockup, modern tech aesthetic, floating device",
+  "mood": "modern and polished",
+  "lighting": { "type": "studio", "direction": "diffuse", "color_temperature": "cool" },
+  "camera": { "lens": "50mm", "aperture": "f/4", "depth_of_field": "moderate", "angle": "high-angle" },
+  "composition": { "rule": "centered", "framing": "medium-shot", "negative_space": "gradient background with subtle depth" },
+  "effects": ["subtle shadow", "soft reflection"],
+  "negative_prompt": "Do NOT include hands, people, text on screen, watermarks, or cluttered backgrounds",
+  "api": { "resolution": "2K", "aspectRatio": "16:9", "thinking": "minimal" }
+}

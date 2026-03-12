@@ -1,0 +1,11 @@
+{
+  "_meta": { "name": "Logo Concept", "category": "cross-over", "description": "Minimal centered logo concepts with vector-like feel" },
+  "style": "minimal logo design, clean vector aesthetic, professional brand mark",
+  "mood": "professional and timeless",
+  "lighting": { "type": "studio", "direction": "front" },
+  "composition": { "rule": "centered", "framing": "close-up", "negative_space": "generous whitespace on all sides" },
+  "color_palette": ["2-3 colors maximum", "white background"],
+  "textures": ["flat clean surfaces"],
+  "negative_prompt": "Do NOT include gradients, photorealism, complex detail, busy backgrounds, or more than 3 colors",
+  "api": { "resolution": "2K", "aspectRatio": "1:1", "thinking": "high" }
+}

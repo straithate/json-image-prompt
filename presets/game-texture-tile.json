@@ -1,0 +1,11 @@
+{
+  "_meta": { "name": "Game Texture Tile", "category": "game", "description": "Seamless tileable textures for game environments" },
+  "style": "seamless tileable texture, PBR-ready, game asset",
+  "mood": "neutral",
+  "lighting": { "type": "natural", "direction": "overhead", "color_temperature": "neutral" },
+  "camera": { "angle": "overhead", "depth_of_field": "deep" },
+  "composition": { "rule": "symmetrical" },
+  "textures": ["seamless edges", "consistent pattern"],
+  "negative_prompt": "Do NOT include objects, characters, shadows from objects, visible seams, or perspective distortion",
+  "api": { "resolution": "1K", "aspectRatio": "1:1", "thinking": "minimal" }
+}

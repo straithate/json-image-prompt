@@ -1,0 +1,10 @@
+{
+  "_meta": { "name": "Web Blog Thumbnail", "category": "web", "description": "Eye-catching blog post thumbnails with bold composition" },
+  "style": "bold editorial photography, high contrast, attention-grabbing",
+  "mood": "bold and engaging",
+  "lighting": { "type": "dramatic", "direction": "left", "color_temperature": "warm" },
+  "camera": { "lens": "35mm", "aperture": "f/4", "depth_of_field": "moderate" },
+  "composition": { "rule": "rule-of-thirds", "framing": "medium-shot", "negative_space": "top area for title text" },
+  "negative_prompt": "Do NOT include text, watermarks, or dull flat lighting",
+  "api": { "resolution": "1K", "aspectRatio": "16:9", "thinking": "minimal" }
+}

@@ -1,0 +1,11 @@
+{
+  "_meta": { "name": "App Avatar Pack", "category": "app", "description": "Consistent style character avatars for user profiles" },
+  "style": "illustrated avatar, consistent art style, friendly character portrait",
+  "mood": "warm and approachable",
+  "lighting": { "type": "studio", "direction": "front", "color_temperature": "warm" },
+  "camera": { "depth_of_field": "shallow" },
+  "composition": { "rule": "centered", "framing": "close-up" },
+  "color_palette": ["diverse skin tones", "soft background color"],
+  "negative_prompt": "Do NOT include full body, busy backgrounds, photorealism, or inconsistent art styles",
+  "api": { "resolution": "1K", "aspectRatio": "1:1", "thinking": "minimal" }
+}

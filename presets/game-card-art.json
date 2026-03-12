@@ -1,0 +1,11 @@
+{
+  "_meta": { "name": "Game Card Art", "category": "game", "description": "Rich detailed art for TCG/CCG card frames" },
+  "style": "fantasy illustration, painterly, rich detail, trading card art",
+  "mood": "epic",
+  "lighting": { "type": "dramatic", "direction": "front", "color_temperature": "neutral" },
+  "camera": { "angle": "eye-level", "depth_of_field": "moderate" },
+  "composition": { "rule": "centered", "framing": "medium-shot", "negative_space": "top for card title, bottom for card text" },
+  "textures": ["painted canvas"],
+  "negative_prompt": "Do NOT include text, watermarks, card frames, borders, or modern objects",
+  "api": { "resolution": "2K", "aspectRatio": "3:4", "thinking": "high" }
+}

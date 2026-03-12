@@ -1,0 +1,12 @@
+{
+  "_meta": { "name": "App Dark Mode Background", "category": "app", "description": "Subtle abstract backgrounds for dark mode app interfaces" },
+  "style": "abstract dark gradient, OLED-friendly, subtle depth",
+  "mood": "sleek and modern",
+  "lighting": { "type": "neon", "direction": "diffuse", "color_temperature": "cool" },
+  "composition": { "framing": "wide-shot" },
+  "color_palette": ["#000000", "#0A0A1A", "#1A1A3E", "subtle accent glow"],
+  "textures": ["smooth gradient", "ultra-subtle noise"],
+  "effects": ["soft ambient glow", "depth layers"],
+  "negative_prompt": "Do NOT include bright areas, white sections, objects, people, text, or high contrast elements",
+  "api": { "resolution": "2K", "aspectRatio": "9:16", "thinking": "minimal" }
+}

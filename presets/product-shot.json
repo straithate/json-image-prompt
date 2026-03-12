@@ -1,0 +1,11 @@
+{
+  "_meta": { "name": "Product Shot", "category": "general", "description": "Clean product photography for e-commerce and marketing" },
+  "style": "professional product photography, commercial, clean",
+  "mood": "clean and premium",
+  "lighting": { "type": "studio", "direction": "diffuse", "color_temperature": "neutral" },
+  "camera": { "lens": "85mm", "aperture": "f/5.6", "depth_of_field": "moderate", "angle": "eye-level" },
+  "composition": { "rule": "centered", "framing": "close-up", "negative_space": "clean white or gradient background" },
+  "textures": ["smooth studio backdrop"],
+  "negative_prompt": "Do NOT include busy backgrounds, text, watermarks, people, or distracting elements",
+  "api": { "resolution": "2K", "aspectRatio": "1:1", "thinking": "minimal" }
+}

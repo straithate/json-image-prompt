@@ -1,0 +1,10 @@
+{
+  "_meta": { "name": "Web Avatar", "category": "web", "description": "Portrait-style images for profile pictures with consistent lighting" },
+  "style": "professional headshot, clean portrait photography",
+  "mood": "warm and approachable",
+  "lighting": { "type": "studio", "direction": "front", "color_temperature": "neutral" },
+  "camera": { "lens": "85mm", "aperture": "f/2.8", "depth_of_field": "shallow", "angle": "eye-level" },
+  "composition": { "rule": "centered", "framing": "close-up" },
+  "negative_prompt": "Do NOT include watermarks, text, busy backgrounds, or full body",
+  "api": { "resolution": "1K", "aspectRatio": "1:1", "thinking": "minimal" }
+}

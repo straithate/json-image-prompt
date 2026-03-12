@@ -1,0 +1,10 @@
+{
+  "_meta": { "name": "Game Character Concept", "category": "game", "description": "Full body character concept art for game development" },
+  "style": "character concept art, detailed digital painting, game art",
+  "mood": "heroic",
+  "lighting": { "type": "studio", "direction": "front", "color_temperature": "neutral" },
+  "camera": { "angle": "eye-level", "depth_of_field": "deep" },
+  "composition": { "rule": "centered", "framing": "full-body", "negative_space": "neutral gray background for character isolation" },
+  "negative_prompt": "Do NOT include busy backgrounds, text, watermarks, multiple characters, or cropped limbs",
+  "api": { "resolution": "2K", "aspectRatio": "3:4", "thinking": "high" }
+}

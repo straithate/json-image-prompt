@@ -1,0 +1,10 @@
+{
+  "_meta": { "name": "Web Hero Section", "category": "web", "description": "Full-width hero images for website headers with text-safe zones" },
+  "style": "professional editorial photography, web-optimized",
+  "mood": "aspirational",
+  "lighting": { "type": "natural", "direction": "diffuse", "color_temperature": "warm" },
+  "camera": { "lens": "24mm", "aperture": "f/5.6", "depth_of_field": "deep" },
+  "composition": { "rule": "rule-of-thirds", "framing": "wide-shot", "negative_space": "left or right third for headline text overlay" },
+  "negative_prompt": "Do NOT include text, watermarks, logos, or busy patterns that conflict with text overlay",
+  "api": { "resolution": "4K", "aspectRatio": "16:9", "thinking": "high" }
+}

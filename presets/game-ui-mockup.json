@@ -1,0 +1,11 @@
+{
+  "_meta": { "name": "Game UI Mockup", "category": "game", "description": "Dark-themed game UI mockups with HUD-style elements" },
+  "style": "game UI design, dark theme, sci-fi HUD aesthetic",
+  "mood": "futuristic and functional",
+  "lighting": { "type": "neon", "direction": "front", "color_temperature": "cool" },
+  "composition": { "framing": "wide-shot" },
+  "color_palette": ["#0A0A1A", "#00FFAA", "#FF4444", "#FFFFFF"],
+  "effects": ["subtle glow on UI elements", "holographic sheen"],
+  "negative_prompt": "Do NOT include real-world objects, photorealism, bright backgrounds, or cluttered layouts",
+  "api": { "resolution": "2K", "aspectRatio": "16:9", "thinking": "high" }
+}

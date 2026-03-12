@@ -1,0 +1,10 @@
+{
+  "_meta": { "name": "App Feature Banner", "category": "app", "description": "Wide promotional banners for in-app feature announcements" },
+  "style": "vibrant promotional banner, modern design, eye-catching",
+  "mood": "exciting and engaging",
+  "lighting": { "type": "studio", "direction": "diffuse", "color_temperature": "warm" },
+  "composition": { "rule": "rule-of-thirds", "framing": "wide-shot", "negative_space": "left or right side for text overlay" },
+  "color_palette": ["vibrant gradient", "complementary accent"],
+  "negative_prompt": "Do NOT include text, watermarks, or dull muted colors",
+  "api": { "resolution": "2K", "aspectRatio": "16:9", "thinking": "minimal" }
+}

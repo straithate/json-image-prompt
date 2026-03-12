@@ -1,0 +1,10 @@
+{
+  "_meta": { "name": "App Notification Graphic", "category": "app", "description": "Small punchy graphics that work at tiny notification sizes" },
+  "style": "bold simple icon, high contrast, minimal detail",
+  "mood": "urgent and clear",
+  "lighting": { "type": "studio", "direction": "front" },
+  "composition": { "rule": "centered", "framing": "extreme-close-up" },
+  "color_palette": ["high contrast primary color", "white"],
+  "negative_prompt": "Do NOT include fine detail, text, gradients, or elements that disappear at small sizes",
+  "api": { "resolution": "1K", "aspectRatio": "1:1", "thinking": "minimal" }
+}

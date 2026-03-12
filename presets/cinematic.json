@@ -1,0 +1,11 @@
+{
+  "_meta": { "name": "Cinematic", "category": "general", "description": "Film-quality scenes with dramatic lighting and shallow DOF" },
+  "style": "cinematic film still, anamorphic lens, movie scene",
+  "mood": "dramatic",
+  "lighting": { "type": "dramatic", "direction": "backlit", "color_temperature": "warm" },
+  "camera": { "lens": "35mm", "aperture": "f/2.8", "depth_of_field": "shallow" },
+  "composition": { "rule": "rule-of-thirds", "framing": "medium-shot" },
+  "effects": ["film grain", "slight vignette", "cinematic color grading"],
+  "negative_prompt": "Do NOT include watermarks, text, UI elements, or digital artifacts",
+  "api": { "resolution": "2K", "aspectRatio": "16:9", "thinking": "high" }
+}

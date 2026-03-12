@@ -1,0 +1,11 @@
+{
+  "_meta": { "name": "Game Splash Screen", "category": "game", "description": "Cinematic splash screens with title-safe composition" },
+  "style": "cinematic game art, AAA quality, dramatic key art",
+  "mood": "epic and dramatic",
+  "lighting": { "type": "dramatic", "direction": "backlit", "color_temperature": "warm" },
+  "camera": { "lens": "35mm", "depth_of_field": "moderate" },
+  "composition": { "rule": "rule-of-thirds", "framing": "wide-shot", "negative_space": "center-top for game title" },
+  "effects": ["volumetric lighting", "cinematic color grading", "particle effects"],
+  "negative_prompt": "Do NOT include text, logos, watermarks, UI elements, or casual style",
+  "api": { "resolution": "4K", "aspectRatio": "16:9", "thinking": "high" }
+}

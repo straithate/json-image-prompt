@@ -1,0 +1,12 @@
+{
+  "_meta": { "name": "Web SaaS Dashboard Background", "category": "web", "description": "Abstract gradient backgrounds for dark-mode SaaS dashboards" },
+  "style": "abstract gradient, dark mode aesthetic, subtle depth layers",
+  "mood": "sophisticated and tech-forward",
+  "lighting": { "type": "neon", "direction": "diffuse", "color_temperature": "cool" },
+  "composition": { "framing": "wide-shot" },
+  "color_palette": ["#0F0F1A", "#1E1E3F", "#4A3AFF", "#00D4FF"],
+  "textures": ["smooth gradient", "subtle noise"],
+  "effects": ["soft glow", "mesh gradient", "depth blur"],
+  "negative_prompt": "Do NOT include text, UI elements, sharp objects, people, or bright white areas",
+  "api": { "resolution": "2K", "aspectRatio": "16:9", "thinking": "minimal" }
+}
